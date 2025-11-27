@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://PassportPhoto.doodax.com" target="_blank"><strong>🚀 LIVE DEMO</strong></a> • 
+  <a href="https://doodax.com/tools/passport-photo-resizer/index.html" target="_blank"><strong>🚀 LIVE DEMO</strong></a> • 
   <a href="https://github.com/hsinidev/passport-photo-resizer/issues">Report Bug</a> • 
   <a href="https://github.com/hsinidev/passport-photo-resizer/pulls">Request Feature</a>
 </p>
